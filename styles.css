@@ -80,3 +80,23 @@ body.dark {
 body.dark .comment {
   border-color: #555;
 }
+/* Лабораторна №5: видима зміна для перевірки автоматичного оновлення на Vercel */
+header#top {
+  background: linear-gradient(135deg, #1a3a6b, #2b5797);
+  color: #fff;
+  padding: 24px;
+  border-radius: 12px;
+}
+header#top h1 {
+  color: #fff;
+}
+.deploy-badge {
+  display: inline-block;
+  margin: 8px 0 0;
+  padding: 4px 12px;
+  background: #ffd54f;
+  color: #1a3a6b;
+  border-radius: 999px;
+  font-weight: bold;
+  font-size: 14px;
+}
